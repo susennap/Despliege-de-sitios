@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#E6EEF2;--court:#CFE0E8;--line:#9DB8C6;--ink:#12263A;--me:#0E8F7E;--cpu:#C2476B;--ball:#12263A;--panel:rgba(230,238,242,.92);
+:root{--bg:#394648;--court:#69995D;--line:#CBAC88;--ink:#EDB6A3;--me:#F8E9E9;--cpu:#C2476B;--ball:#12263A;--panel:rgba(230,238,242,.92);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1A26;--court:#0F2A3D;--line:#2B4A60;--ink:#E7F1F5;--me:#7FDBCA;--cpu:#F29BB4;--ball:#FFFFFF;--panel:rgba(11,26,38,.92);color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0B1A26;--court:#0F2A3D;--line:#2B4A60;--ink:#E7F1F5;--me:#7FDBCA;--cpu:#F29BB4;--ball:#FFFFFF;--panel:rgba(11,26,38,.92);color-scheme:dark}
@@ -45,7 +45,7 @@ button:focus-visible{outline:3px solid var(--cpu);outline-offset:2px}
     <canvas id="c" aria-label="Campo de juego"></canvas>
     <div class="ov" id="ov">
       <h2 id="ot">Pong</h2>
-      <p id="od">Mueve el ratón o el dedo, o usa W y S. Gana quien llegue a 7.</p>
+      <p id="od">Mueve el ratón o el dedo, o usa W y S. Gana quien llegue a 5.</p>
       <div class="lv" id="lv">
         <button data-lv="facil" aria-pressed="false">Fácil</button>
         <button data-lv="normal" aria-pressed="true">Normal</button>
@@ -59,7 +59,7 @@ button:focus-visible{outline:3px solid var(--cpu);outline-offset:2px}
 <script>
 const $=id=>document.getElementById(id);
 const cv=$('c'),ctx=cv.getContext('2d'),ov=$('ov'),go=$('go');
-const W=800,H=500,PW=12,PH=84,BR=7,PX=24,WIN=7,BASE=380,MAXS=760;
+const W=800,H=500,PW=12,PH=84,BR=7,PX=24,WIN=5,BASE=380,MAXS=760;
 const LV={facil:[230,70],normal:[320,38],dificil:[430,12]};
 let lv='normal',st='idle',ps=0,cs=0,pl=H/2,cp=H/2,bx=W/2,by=H/2,vx=0,vy=0,sp=BASE,wait=0,off=0,last=0;
 const col={},keys={up:false,dn:false};
